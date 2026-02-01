@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knowledge Base - F5M</title>
+    <meta name="description" content="Comprehensive guides and documentation for F5M game server hosting. Learn about server management, security, and getting started with our hosting services.">
+    <meta name="keywords" content="game server hosting, minecraft hosting, discord bot hosting, server management, server security, game server setup">
+    <meta name="author" content="F5M">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://F5M.com/kb/">
+    <meta property="og:title" content="Knowledge Base - F5M">
+    <meta property="og:description" content="Comprehensive guides and documentation for F5M game server hosting. Learn about server management, security, and getting started with our hosting services.">
+    <meta property="og:image" content="https://F5M.com/assets/wispbyte_blue_nobg.webp">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://F5M.com/kb/">
+    <meta property="twitter:title" content="Knowledge Base - F5M">
+    <meta property="twitter:description" content="Comprehensive guides and documentation for F5M game server hosting. Learn about server management, security, and getting started with our hosting services.">
+    <meta property="twitter:image" content="https://F5M.com/assets/wispbyte_blue_nobg.webp">
+
+    <link rel="stylesheet" href="/kb/css/style.css?v=2">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link rel="icon" href="/assets/favicon.ico">
+</head>
+<body>
+    <div class="kb-wrapper">
+        <header class="kb-header">
+            <div class="kb-nav">
+                <a href="/" class="kb-logo">
+                    <img src="/assets/wispbyte_blue_nobg.webp" alt="F5M Logo">
+                    <span>F5M</span>
+                </a>
+                <nav class="kb-nav-links">
+                    <div class="kb-nav-actions">
+                        <a href="/client" class="kb-nav-button">
+                            <i class="fas fa-user"></i>
+                            <span>Client Area</span>
+                        </a>
+                        <a href="/discord" class="kb-nav-button discord">
+                            <i class="fab fa-discord"></i>
+                            <span>Discord</span>
+                        </a>
+                    </div>
+                </nav>
+                <button class="kb-mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </header>
+
+        <div class="kb-hero kb-hero-text">
+            <i class="fas fa-book-open kb-hero-icon"></i>
+            <h1 class="kb-hero-title">Knowledge Base</h1>
+            <p class="kb-hero-subtitle">Your comprehensive guide to game server hosting and management</p>
+            <form class="kb-search-box kb-search-hero" id="kb-search-form">
+                <input type="text" id="kb-search-input" placeholder="Search articles, guides, and more..." autocomplete="off">
+                <button type="submit">
+                    <i class="fas fa-search"></i>
+                </button>
+            </form>
+            <div class="kb-search-results" id="kb-search-results"></div>
+        </div>
+
+        <section class="kb-faq-section">
+            <h2 class="kb-section-title"><i class="fas fa-question-circle"></i> Frequently Asked Questions</h2>
+            <div class="kb-faq-list">
+                <div class="kb-faq-item">
+                    <div class="kb-faq-question">
+                        <h3><i class="fas fa-server"></i> How do I create my first server?</h3>
+                        <i class="fas fa-chevron-down chevron"></i>
+                    </div>
+                    <div class="kb-faq-answer">
+                        <p>Creating your first server is easy! Simply sign up for a F5M account, choose your preferred option, and follow our intuitive server creation page. Your server will be ready in minutes and you would be able to add your files.</p>
+                    </div>
+                </div>
+                <div class="kb-faq-item">
+                    <div class="kb-faq-question">
+                        <h3><i class="fas fa-gamepad"></i> What can I host on my server?</h3>
+                        <i class="fas fa-chevron-down chevron"></i>
+                    </div>
+                    <div class="kb-faq-answer">
+                        <p>F5M supports a wide range of popular options such as NodeJS, Python, Java, C#, Bun, and more! You can host any website, API, or service you want. If you opt for Premium, you can also host games such as Minecraft!</p>
+                    </div>
+                </div>
+                <div class="kb-faq-item">
+                    <div class="kb-faq-question">
+                        <h3><i class="fas fa-headset"></i> How do I get support?</h3>
+                        <i class="fas fa-chevron-down chevron"></i>
+                    </div>
+                    <div class="kb-faq-answer">
+                        <p>Our support team is available 24/7 through multiple channels. You can reach us via email, our Discord server or the billing area if you are a Premium customer. We also offer comprehensive documentation and video tutorials for self-help.</p>
+                    </div>
+                </div>
+                <div class="kb-faq-item">
+                    <div class="kb-faq-question">
+                        <h3><i class="fas fa-shield-alt"></i> How do I keep my server secure?</h3>
+                        <i class="fas fa-chevron-down chevron"></i>
+                    </div>
+                    <div class="kb-faq-answer">
+                        <p>We provide multiple layers of security including DDoS protection & two-factor authentication. Our control panel includes security tools to manage access, monitor activity, and configure your server as you'd like.</p>
+                    </div>
+                </div>
+                <div class="kb-faq-item">
+                    <div class="kb-faq-question">
+                        <h3><i class="fas fa-sync-alt"></i> Can I upgrade or downgrade my plan?</h3>
+                        <i class="fas fa-chevron-down chevron"></i>
+                    </div>
+                    <div class="kb-faq-answer">
+                        <p>Yes! You can upgrade or downgrade your plan at any time through the control panel. Upgrades & downgrades are applied instantly. No data loss occurs during the process.</p>
+                    </div>
+                </div>
+                <div class="kb-faq-item">
+                    <div class="kb-faq-question">
+                        <h3><i class="fas fa-database"></i> How are backups handled?</h3>
+                        <i class="fas fa-chevron-down chevron"></i>
+                    </div>
+                    <div class="kb-faq-answer">
+                        <p>You can create manual backups at any time through the control panel if you are a Premium customer. All backups are encrypted and only accessible by you.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="kb-main-features">
+            <div class="kb-main-feature-card">
+                <i class="fas fa-rocket"></i>
+                <h2>Getting Started</h2>
+                <p>New to F5M? Learn the basics and launch your first server in minutes.</p>
+                <a href="/kb/getting-started" class="kb-button">Get Started</a>
+            </div>
+            <div class="kb-main-feature-card">
+                <i class="fas fa-server"></i>
+                <h2>Server Management</h2>
+                <p>Master server setup, configuration, and advanced management tools.</p>
+                <a href="/kb/server-management" class="kb-button">Manage Servers</a>
+            </div>
+            <div class="kb-main-feature-card">
+                <i class="fas fa-shield-alt"></i>
+                <h2>Security</h2>
+                <p>Protect your server and data with our best security practices.</p>
+                <a href="/kb/security" class="kb-button">View Security</a>
+            </div>
+        </section>
+
+        <section class="kb-help-section-wide">
+            <h2 class="kb-section-title"><i class="fas fa-headset"></i> Need Help?</h2>
+            <div class="kb-help-cards-wide">
+                <a href="/contact" class="kb-help-card-wide">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h3>Contact Support</h3>
+                        <p>Reach out to our expert team for personalized assistance with any issue or question.</p>
+                    </div>
+                </a>
+                <a href="/discord" class="kb-help-card-wide">
+                    <i class="fab fa-discord"></i>
+                    <div>
+                        <h3>Join Discord</h3>
+                        <p>Connect with our community, get real-time help, and share your ideas with other users.</p>
+                    </div>
+                </a>
+                <a href="https://billing.F5M.com/plugin/support_manager/client_tickets/" class="kb-help-card-wide">
+                    <i class="fas fa-ticket"></i>
+                    <div>
+                        <h3>Billing Tickets</h3>
+                        <p>If you are a premium customer, you can create a billing ticket if you need help with your service.</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="kb-footer">
+        <div class="kb-footer-content">
+            <div class="kb-footer-section">
+                <div class="kb-footer-logo">
+                    <img src="/assets/wispbyte_blue_nobg.webp" alt="F5M Logo">
+                    <span>F5M</span>
+                </div>
+                <p class="kb-footer-description">High-performance hosting service with a focus on reliability and user experience.</p>
+                <div class="kb-footer-social">
+                    <a href="/discord" class="kb-social-link">
+                        <i class="fab fa-discord"></i>
+                    </a>
+                    <a href="https://twitter.com/wispbytes" class="kb-social-link">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://github.com/wispbytes" class="kb-social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="kb-footer-section">
+                <h3>Quick Links</h3>
+                <ul class="kb-footer-links">
+                    <li><a href="/kb">Knowledge Base</a></li>
+                    <li><a href="/kb/getting-started">Getting Started</a></li>
+                    <li><a href="/kb/server-management">Server Management</a></li>
+                    <li><a href="/kb/security">Security</a></li>
+                </ul>
+            </div>
+            <div class="kb-footer-section">
+                <h3>Support</h3>
+                <ul class="kb-footer-links">
+                    <li><a href="/contact">Contact Us</a></li>
+                    <li><a href="/discord">Discord Support</a></li>
+                    <li><a href="https://status.F5M.com">Server Status</a></li>
+                </ul>
+            </div>
+            <div class="kb-footer-section">
+                <h3>Legal</h3>
+                <ul class="kb-footer-links">
+                    <li><a href="/terms">Terms of Service</a></li>
+                    <li><a href="/privacy">Privacy Policy</a></li>
+                    <li><a href="/fair-use">Fair Use</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="kb-footer-bottom">
+            <p>&copy; 2026 F5M. All rights reserved.</p>
+            <div class="kb-footer-bottom-links">
+                <a href="/sitemap.xml">Sitemap</a>
+                <a href="/contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+</div>
+<script>
+    // Mobile menu toggle
+    const mobileToggle = document.querySelector('.kb-mobile-toggle');
+    const navLinks = document.querySelector('.kb-nav-links');
+
+    mobileToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+    });
+
+    // Close menu when clicking outside
+    document.addEventListener('click', (e) => {
+        if (!navLinks.contains(e.target) && !mobileToggle.contains(e.target)) {
+            navLinks.classList.remove('active');
+        }
+    });
+
+    // Search functionality
+    const searchForm = document.getElementById('kb-search-form');
+    const searchInput = document.getElementById('kb-search-input');
+    const searchResults = document.getElementById('kb-search-results');
+    
+    // Sample search data - replace with your actual content
+    const searchData = [
+        {
+            title: 'Getting Started Guide',
+            description: 'Learn how to set up your first server with F5M',
+            url: '/kb/getting-started',
+            category: 'Getting Started'
+        },
+        {
+            title: 'Server Management Basics',
+            description: 'Essential tips for managing your game server',
+            url: '/kb/server-management',
+            category: 'Server Management'
+        },
+        {
+            title: 'Security Best Practices',
+            description: 'Keep your server and data secure with these tips',
+            url: '/kb/security',
+            category: 'Security'
+        }
+    ];
+
+    searchForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const query = searchInput.value.toLowerCase().trim();
+        
+        if (query.length < 2) {
+            searchResults.innerHTML = '<p class="kb-search-message">Please enter at least 2 characters to search</p>';
+            searchResults.style.display = 'block';
+            return;
+        }
+
+        const results = searchData.filter(item => 
+            item.title.toLowerCase().includes(query) || 
+            item.description.toLowerCase().includes(query) ||
+            item.category.toLowerCase().includes(query)
+        );
+
+        displayResults(results);
+    });
+
+    function displayResults(results) {
+        if (results.length === 0) {
+            searchResults.innerHTML = '<p class="kb-search-message"><i class="fas fa-search"></i> No results found. Try different keywords.</p>';
+            searchResults.style.display = 'block';
+            return;
+        }
+
+        const resultsHTML = results.map(result => `
+            <a href="${result.url}" class="kb-search-result-link">
+                <div class="kb-search-result layout-4">
+                    <span class="kb-search-category">
+                        <i class="fas fa-tag"></i>
+                        ${result.category}
+                    </span>
+                    <div class="kb-search-result-content">
+                        <h3>${result.title}</h3>
+                        <p>${result.description}</p>
+                    </div>
+                </div>
+            </a>
+        `).join('');
+
+        searchResults.innerHTML = resultsHTML;
+        searchResults.style.display = 'block';
+    }
+
+    // Clear results when input is empty
+    searchInput.addEventListener('input', () => {
+        if (searchInput.value.trim() === '') {
+            searchResults.style.display = 'none';
+        }
+    });
+
+    // Close results when clicking outside
+    document.addEventListener('click', (e) => {
+        if (!searchForm.contains(e.target)) {
+            searchResults.style.display = 'none';
+        }
+    });
+
+    // FAQ Accordion functionality
+    document.querySelectorAll('.kb-faq-question').forEach(question => {
+        question.addEventListener('click', () => {
+            const item = question.parentElement;
+            const isActive = item.classList.contains('active');
+            
+            // Close all other items
+            document.querySelectorAll('.kb-faq-item').forEach(otherItem => {
+                otherItem.classList.remove('active');
+            });
+            
+            // Toggle current item
+            if (!isActive) {
+                item.classList.add('active');
+            }
+        });
+    });
+</script>
+</body>
+</html> 
